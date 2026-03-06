@@ -1,4 +1,4 @@
-# Robotic Arm Package Dispatcher
+# Robotic Arm Package Controller
 
 A high-performance TypeScript utility designed for Smarter Technology’s robotic automation factory. This module implements the sorting logic required to dispatch packages to the correct stacks based on dimensions (cm) and mass (kg).
 
