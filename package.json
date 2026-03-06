@@ -1,0 +1,21 @@
+{
+    "name": "package-controller",
+    "version": "1.0.0",
+    "description": "A TypeScript project to sort packages based on their dimensions and mass.",
+    "type": "module",
+    "main": "src/index.ts",
+    "scripts": {
+        "start": "node src/index.ts",
+        "typecheck": "tsc --noEmit",
+        "test": "node --test"
+    },
+    "dependencies": {
+        "zod": "^4.3.6"
+    },
+    "devDependencies": {
+        "@types/jest": "^29.0.0",
+        "jest": "^29.0.0",
+        "ts-jest": "^29.0.0",
+        "typescript": "^5.2.2"
+    }
+}
